@@ -3,14 +3,6 @@ HTTP communication in the context of REST APIs involves using standard HTTP meth
 operations on resources identified by URLs. Each HTTP verb provides a specific action, making REST APIs intuitive and
 enabling clear, predictable interactions between clients and servers.
 
-## General Guidelines
-
-...
-
-
-
-
-
 ## HTTP `GET` Method Guidelines
 The HTTP GET method is a request method used to retrieve data from a specified resource on the server. It's one of the
 most commonly used HTTP methods and is primarily used for fetching information. When a client sends a GET request to a
@@ -1117,7 +1109,7 @@ resource exists (via the status code) without downloading the entire resource
 <br>
 
 
-### Always use `HEAD` requests to retrieve header information of single resource or a collections of resources
+### Always use `HEAD` requests to retrieve header information of a single resource or a collection of resources
 The `HEAD` method returns the metadata of an object for a `GET` response. It is an idempotent operation.
 
 The `HEAD` method is used to retrieve the headers of a resource without fetching the actual body. This is useful

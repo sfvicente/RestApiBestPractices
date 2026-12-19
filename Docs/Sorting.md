@@ -108,7 +108,3 @@ Content-Type: application/json
 
 See also: Filtering
 <br><br>
-
-
-
-## ...

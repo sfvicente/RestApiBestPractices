@@ -180,7 +180,7 @@ GET /api/products?price[lt]=100&price[gt]=10
 <br><br>
 
 
-### Consider limit the number of filter combinations to avoid performance issues
+### Consider limiting the number of filter combinations to avoid performance issues
 Restricting the number of filter combinations helps maintain API performance and prevents excessive query
 complexity. Overly complex filters can degrade response times, increase server load, and may result in timeout
 errors. Defining limits on filter combinations ensures that the API remains responsive and scalable under heavy use.
@@ -290,7 +290,7 @@ Tags: `sorting`
 <br><br>
 
 
-### Always return 200 OK for successful filtered requests, even when the result set is empty.
+### Always return 200 OK for successful filtered requests, even when the result set is empty
 When processing a request that involves filtering resources, the server should always return a `200 OK` status code if the
 request is successful, regardless of whether the filtered result set contains any resources. This approach ensures consistency
 in API responses and provides clear feedback to the client that the request was processed successfully without any errors.

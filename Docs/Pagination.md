@@ -161,7 +161,7 @@ Tags: `partial sets` `pagination` `limited results` `client expectations` `data 
 
 
 
-## ...
+## Implementation Guidelines
 
 
 ### Always use query parameters for pagination

@@ -3,13 +3,6 @@ The **Caching** section provides best practices for managing the storage and ret
 performance, reduce latency, and optimise server resources. It includes strategies for setting cache directives,
 distinguishing between public and private caches, and maintaining data freshness while ensuring security.
 
-## General
-
-...
-
-
-## ...
-
 
 ## Define Cache-Control Headers to Manage Caching Behavior
 The `Cache-Control` header provides precise control over how resources are cached by clients, proxies, and CDNs, allowing

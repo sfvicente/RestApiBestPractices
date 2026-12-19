@@ -4,13 +4,6 @@ metadata in responses. It allows clients to navigate resources, perform operatio
 without relying solely on hardcoded URLs or external documentation. By embedding contextual links and controls, 
 hypermedia ensures flexibility, enhances discoverability, and promotes decoupling between client and server.
 
-## General
-
-...
-
-
-## ...
-
 ## Use HATEOAS to Provide Navigation Links in Responses
 Hypermedia as the Engine of Application State (HATEOAS) is a REST principle that enhances API interactions
 by embedding navigation links in responses. These links guide clients through the API dynamically, reducing
