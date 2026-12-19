@@ -371,7 +371,7 @@ In this example, the response body includes a full representation of the newly c
 
 
 ### Consider returning a `202` status code for successful `POST` requests when the request is accepted but processing is not yet complete
-For `POST` requests where the processing of the request may take additional time, it’s recommended to return a `202 Accepted` status code,
+For `POST` requests where the processing of the request may take additional time, it's recommended to return a `202 Accepted` status code,
 indicating that the request has been received but is not yet complete. This approach signals to the client that processing will continue
 asynchronously, allowing them to proceed without waiting for the operation to finish.
 
@@ -458,7 +458,7 @@ Content-Type: application/json
 }
 ```
 
-In this example, the server generates the `id` field upon resource creation and returns it in the response payload, keeping ID assignment entirely within the server’s control.
+In this example, the server generates the `id` field upon resource creation and returns it in the response payload, keeping ID assignment entirely within the server's control.
 
 <br><br>
 
@@ -835,7 +835,7 @@ process has been successfully handled, however, the body of the response does no
 
 ### Always ensure that `DELETE` operations are idempotent
 For `DELETE` operations, if a client issues a `DELETE` request for a resource, repeating the request should not cause an
-error or additional changes—the resource should be deleted the first time, and subsequent requests should confirm that
+error or additional changesâ€”the resource should be deleted the first time, and subsequent requests should confirm that
 the resource is already deleted.
 
 **Key Points for Idempotent `DELETE` Operations:**

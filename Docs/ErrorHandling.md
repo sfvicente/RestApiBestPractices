@@ -279,7 +279,7 @@ information. This helps clients quickly report issues and get assistance in reso
 a significant server failure. 
 
 By including a support email or URL in the error response, you offer a clear path for clients to seek help. This is particularly
-important for high-impact scenarios, where the client is dependent on the service’s uptime and availability. 
+important for high-impact scenarios, where the client is dependent on the service's uptime and availability. 
 
 Providing support information demonstrates a commitment to reliable service and helps clients avoid frustration when encountering
 unexpected errors.

@@ -385,7 +385,7 @@ integration and reducing client-side implementation complexity.
 
 **Key Hypermedia Concepts**  
 - **HATEOAS (Hypermedia as the Engine of Application State)**: Links within responses direct clients to discover and perform operations dynamically, reducing reliance on hardcoded URLs.  
-- **Self-Descriptive Responses**: Each response includes enough context to guide the client’s next steps.  
+- **Self-Descriptive Responses**: Each response includes enough context to guide the client's next steps.  
 - **Link Relations**: Define the purpose of each link using standard or custom relation types (e.g., `self`, `next`, `previous`).  
 
 **Example: Consistent Hypermedia Response**  
@@ -418,7 +418,7 @@ integration and reducing client-side implementation complexity.
 
 **Recommendations**  
 - Design hypermedia responses to match the API's domain-specific workflows, guiding clients effectively.  
-- Avoid overloading responses with unnecessary links; only include those relevant to the client’s immediate context.  
+- Avoid overloading responses with unnecessary links; only include those relevant to the client's immediate context.  
 - Clearly document link relations and their expected behavior in the API specification.  
 - Ensure backward compatibility by maintaining consistent hypermedia structures when updating APIs.  
 
@@ -438,7 +438,7 @@ navigate and interact with APIs effectively.
 
 - **Choose a Standard**: Select a hypermedia format like HAL (Hypertext Application Language) or JSON:API to structure API responses consistently.  
 - **Embed Links and Metadata**: Use standard properties (e.g., `_links` in HAL or `links` in JSON:API) to include navigational links and related metadata.  
-- **Follow Specification Rules**: Ensure your API adheres strictly to the chosen media type’s specifications for compatibility with libraries and tools.  
+- **Follow Specification Rules**: Ensure your API adheres strictly to the chosen media type's specifications for compatibility with libraries and tools.  
 - **Simplify Client Development**: Leverage client libraries built for standard media types to reduce implementation complexity and errors.  
 
 **Example Using HAL**

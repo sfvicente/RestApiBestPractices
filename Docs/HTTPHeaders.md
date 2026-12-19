@@ -204,8 +204,8 @@ helps both developers and systems to understand and handle the headers efficient
 - Feature Flags: When including feature flags or toggles, a name like `Feature-Flag` is both succinct and explanatory.
 
 To implement concise yet descriptive custom headers:
-- Choose names that are as short as possible while still clearly indicating the header’s purpose.
-- Avoid unnecessary abbreviations that could obscure the header’s meaning.
+- Choose names that are as short as possible while still clearly indicating the header's purpose.
+- Avoid unnecessary abbreviations that could obscure the header's meaning.
 - Ensure the header names are consistent across different parts of the application for uniformity.
 
 Tags: `headers` `custom headers` `concise` `descriptive` `readability`

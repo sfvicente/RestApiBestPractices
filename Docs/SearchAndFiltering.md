@@ -100,7 +100,7 @@ GET /api/products?category=electronics&price<100
 ### Consider supporting partial matching and wildcards in search queries
 Enhance search functionality by supporting partial matching and wildcard characters to improve flexibility and user
 experience. By allowing partial matches and wildcard symbols, the API can accommodate varied search needs, helping
-users find relevant data even when exact matches aren’t available or when they have incomplete information. This
+users find relevant data even when exact matches aren't available or when they have incomplete information. This
 approach broadens search capabilities, making the API more adaptable and user-friendly.
 
 Partial matching enables clients to retrieve items with names or identifiers that match part of the search term,
@@ -118,7 +118,7 @@ GET /api/v1/products?search=lap*&match=partial
 ```
 
 In this example, the search query uses a wildcard `*` to return results that include any products beginning with
-“lap.” Partial matching helps retrieve relevant items based on incomplete or approximate search input.
+"lap." Partial matching helps retrieve relevant items based on incomplete or approximate search input.
 
 <br><br>
 

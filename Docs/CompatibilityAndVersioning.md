@@ -21,7 +21,7 @@ their client requests accordingly.
 **Key Points:**
 - **Enhances clarity and transparency**: Clients are informed of mistakes rather than unknowingly submitting invalid data.
 - **Improves security**: Rejecting unknown fields reduces the attack surface by avoiding unanticipated inputs.
-- **Reinforces proper API usage**: Ensures clients adhere to the API’s expected schema and structure.
+- **Reinforces proper API usage**: Ensures clients adhere to the API's expected schema and structure.
 
 **Example of an invalid request with unknown fields:**
 ```http
@@ -55,7 +55,7 @@ Tags: `validation`, `error-handling`, `security`, `http-400-bad-request`, `data-
 ### Avoid ignoring unknown input fields in the URI by returning an error with an HTTP 400 status code
 To ensure that API requests are accurately formed and to prevent unexpected behavior, avoid silently accepting unknown fields
 in the URI. Instead, return an HTTP `400 Bad Request` status code to clearly indicate that the request contains invalid or
-unexpected parameters. This approach improves clarity and helps clients understand when their requests do not meet the API’s
+unexpected parameters. This approach improves clarity and helps clients understand when their requests do not meet the API's
 expected format.
 
 Validating the structure of the URI and rejecting any unknown fields ensures consistency, enhances security, and reduces
@@ -222,7 +222,7 @@ communication to clients about the timeline and steps required for migration.
 - **Backward Compatibility**: Maintain the deprecated service in its current state until the removal date, ensuring clients have sufficient time to transition.  
 - **Monitoring**: Track usage of the deprecated service to understand client migration progress and provide additional support if necessary.  
 
-By incrementing the version number and planning service deprecation thoughtfully, you minimise disruption to clients and maintain trust in the API’s reliability.  
+By incrementing the version number and planning service deprecation thoughtfully, you minimise disruption to clients and maintain trust in the API's reliability.  
 <br><br>
 
 
@@ -322,7 +322,7 @@ requests or missing data in responses.
 - **Backward Compatibility**: Maintain support for the old parameter names in the previous version to provide a transition period for clients.  
 - **Communication**: Notify clients in advance of planned parameter renaming, offering detailed guidance and example implementations for the new version.  
 
-By versioning changes to parameter names, you safeguard client applications from unexpected disruptions and uphold the integrity of your service’s API.  
+By versioning changes to parameter names, you safeguard client applications from unexpected disruptions and uphold the integrity of your service's API.  
 <br><br>
 
 
@@ -424,13 +424,13 @@ invalid requests or missing data in responses.
 - **Backward Compatibility**: Maintain support for the old parameter names in the previous version to provide a transition period for clients.  
 - **Communication**: Notify clients in advance of planned parameter renaming, offering detailed guidance and example implementations for the new version.  
 
-By versioning changes to parameter names, you safeguard client applications from unexpected disruptions and uphold the integrity of your service’s API.  
+By versioning changes to parameter names, you safeguard client applications from unexpected disruptions and uphold the integrity of your service's API.  
 <br><br>
 
 
 ### Always increment the version number of services when there are changes in the behavior of an existing service operations
-Changes to the behaviour of a service operation—such as modifying its logic, altering default values, or adjusting response
-timing—constitute breaking changes. These updates can lead to unexpected outcomes for clients relying on the original behaviour,
+Changes to the behaviour of a service operationâ€”such as modifying its logic, altering default values, or adjusting response
+timingâ€”constitute breaking changes. These updates can lead to unexpected outcomes for clients relying on the original behaviour,
 necessitating an increment in the version number.  
 
 Behaviour defines how a service processes requests and delivers responses. Alterations to this behaviour can affect client

@@ -220,7 +220,7 @@ Content-Type: application/json
 ```
 
 In this example, the API successfully returns the requested user profile with the `200 OK` status, along with the response body
-containing the user’s details. This makes it clear that the request was processed without errors.
+containing the user's details. This makes it clear that the request was processed without errors.
 
 <br><br>
 
@@ -1090,7 +1090,7 @@ during periods of maintenance or high load.
 
 ### Always use `505 HTTP Version Not Supported` when the server does not support the HTTP protocol version used in the request
 Use the `505 HTTP Version Not Supported` status code to indicate that the server does not support the HTTP protocol version
-that was used in the client’s request. This informs the client that the version of HTTP specified in the request is not
+that was used in the client's request. This informs the client that the version of HTTP specified in the request is not
 supported by the server, and therefore, the server cannot process the request.
 
 **Example Request**

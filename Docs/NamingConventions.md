@@ -134,7 +134,7 @@ readability and consistency of the API. This format aligns well with common prog
 for uniformity in naming conventions, making it easier for developers to interact with the API.
 
 Snake_case is easier to read than alternatives like camelCase or kebab-case because underscores provide clear separation between words, especially
-in URLs where spacing isn’t possible. Consistent casing across an API also reduces cognitive load for developers and avoids common issues with case sensitivity.
+in URLs where spacing isn't possible. Consistent casing across an API also reduces cognitive load for developers and avoids common issues with case sensitivity.
 
 **Benefits of Using Snake Case for Query Parameters:**
 - **Readability**: Snake_case is easy to scan and interpret, making query parameters self-explanatory.
