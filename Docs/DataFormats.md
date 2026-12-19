@@ -3,14 +3,7 @@ The **Data Formats** section focuses on standardizing how data is represented an
 consistency, efficiency, and interoperability. It includes guidelines on default formats like JSON, efficient
 encoding practices, and techniques for minimizing payload size to optimise performance and enhance client compatibility.
 
-## General
-
-...
-
-
-## ...
-
-## Use JSON as the default fata format for responses
+## Use JSON as the default data format for responses
 JSON is widely supported, lightweight, and easy to read, making it the preferred data format for REST API
 responses. Using JSON as the default ensures compatibility with most modern programming languages and
 tools, streamlining client integration and simplifying data processing.

@@ -100,7 +100,7 @@ GET /api/products?category=electronics&price<100
 ### Consider supporting partial matching and wildcards in search queries
 Enhance search functionality by supporting partial matching and wildcard characters to improve flexibility and user
 experience. By allowing partial matches and wildcard symbols, the API can accommodate varied search needs, helping
-users find relevant data even when exact matches aren’t available or when they have incomplete information. This
+users find relevant data even when exact matches aren't available or when they have incomplete information. This
 approach broadens search capabilities, making the API more adaptable and user-friendly.
 
 Partial matching enables clients to retrieve items with names or identifiers that match part of the search term,
@@ -118,7 +118,7 @@ GET /api/v1/products?search=lap*&match=partial
 ```
 
 In this example, the search query uses a wildcard `*` to return results that include any products beginning with
-“lap.” Partial matching helps retrieve relevant items based on incomplete or approximate search input.
+"lap." Partial matching helps retrieve relevant items based on incomplete or approximate search input.
 
 <br><br>
 
@@ -180,7 +180,7 @@ GET /api/products?price[lt]=100&price[gt]=10
 <br><br>
 
 
-### Consider limit the number of filter combinations to avoid performance issues
+### Consider limiting the number of filter combinations to avoid performance issues
 Restricting the number of filter combinations helps maintain API performance and prevents excessive query
 complexity. Overly complex filters can degrade response times, increase server load, and may result in timeout
 errors. Defining limits on filter combinations ensures that the API remains responsive and scalable under heavy use.
@@ -290,7 +290,7 @@ Tags: `sorting`
 <br><br>
 
 
-### Always return 200 OK for successful filtered requests, even when the result set is empty.
+### Always return 200 OK for successful filtered requests, even when the result set is empty
 When processing a request that involves filtering resources, the server should always return a `200 OK` status code if the
 request is successful, regardless of whether the filtered result set contains any resources. This approach ensures consistency
 in API responses and provides clear feedback to the client that the request was processed successfully without any errors.

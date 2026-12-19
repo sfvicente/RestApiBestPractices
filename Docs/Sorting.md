@@ -11,7 +11,7 @@ of an API. By providing options for sorting, clients can retrieve data in a mann
 it easier to find relevant information quickly.
 
 When clients can dictate the sorting criteria, they can prioritize the data that is most important to them, whether
-it’s by relevance, date, name, or any other relevant attribute. This feature can improve user satisfaction and streamline
+it's by relevance, date, name, or any other relevant attribute. This feature can improve user satisfaction and streamline
 the development process by reducing the need for additional post-processing on the client side.
 
 **Key Points:**
@@ -108,7 +108,3 @@ Content-Type: application/json
 
 See also: Filtering
 <br><br>
-
-
-
-## ...

@@ -3,13 +3,6 @@ The **Caching** section provides best practices for managing the storage and ret
 performance, reduce latency, and optimise server resources. It includes strategies for setting cache directives,
 distinguishing between public and private caches, and maintaining data freshness while ensuring security.
 
-## General
-
-...
-
-
-## ...
-
 
 ## Define Cache-Control Headers to Manage Caching Behavior
 The `Cache-Control` header provides precise control over how resources are cached by clients, proxies, and CDNs, allowing
@@ -203,7 +196,7 @@ Proper implementation of `304 Not Modified` responses ensures efficient bandwidt
 
 ## Avoid caching for dynamic data
 Dynamic data represents frequently changing information that may lose relevance or accuracy quickly if cached. Avoid
-caching such data to ensure clients always receive up-to-date responses, maintaining the integrity and timeliness of the API’s output.  
+caching such data to ensure clients always receive up-to-date responses, maintaining the integrity and timeliness of the API's output.  
 
 **Examples of Dynamic Data**  
 - Real-time stock prices  
@@ -256,7 +249,7 @@ Cached data must be invalidated promptly when the underlying resource changes to
 up-to-date information. Failing to invalidate stale caches can lead to inconsistencies, incorrect data, and a
 poor user experience.
 
-- **Leverage Cache Invalidation Headers**: Use headers like `ETag` and `Last-Modified` to inform caches of the resource’s current state and allow efficient validation.  
+- **Leverage Cache Invalidation Headers**: Use headers like `ETag` and `Last-Modified` to inform caches of the resource's current state and allow efficient validation.  
 - **Invalidate Proactively**: When updating or deleting resources, send invalidation instructions to caches (e.g., using `Cache-Control: no-cache` or `max-age=0`).  
 - **Support Resource Purging**: Implement mechanisms for purging or updating specific cached resources in shared caches (e.g., CDNs) when changes occur.
 
@@ -306,7 +299,7 @@ help control where responses can be cached, preventing sensitive information fro
 unintended users.
 
 - **Use `public` for Shared Caches**: Mark responses as `public` when they can safely be cached by shared caching systems, such as CDNs or proxy servers.  
-- **Use `private` for Sensitive Data**: Mark responses as `private` to ensure caching only occurs in the user’s browser or local cache, avoiding storage in shared caches.  
+- **Use `private` for Sensitive Data**: Mark responses as `private` to ensure caching only occurs in the user's browser or local cache, avoiding storage in shared caches.  
 - **Combine with Other Directives**: Use `max-age`, `no-store`, or `no-cache` alongside `public` or `private` to fine-tune caching behaviour.
 
 **Client Request**
@@ -352,7 +345,7 @@ Content-Type: application/json
 
 **Scenarios**
 - **Public Resources**: Cache publicly accessible information (e.g., product catalogues) to improve load times and reduce server load.  
-- **Sensitive Data**: Use `private` or `no-store` for user-specific or confidential data to ensure it’s not cached in shared systems.  
+- **Sensitive Data**: Use `private` or `no-store` for user-specific or confidential data to ensure it's not cached in shared systems.  
 - **Dynamic Content**: Combine `no-cache` with appropriate cache directives to validate the data freshness while maintaining security.  
 
 Proper use of cache directives ensures APIs leverage caching benefits without compromising data integrity or security.

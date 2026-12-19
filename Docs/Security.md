@@ -88,7 +88,7 @@ Covers the mechanisms for verifying user identity and controlling access to reso
 <br>
 
 
-### Avoid submitting authentication credentials in the request body.
+### Avoid submitting authentication credentials in the request body
 
 Although uncommon, it is a possible implementation for an API authentication. However this would indicate a non-RESTful design, which
 is not recommended.

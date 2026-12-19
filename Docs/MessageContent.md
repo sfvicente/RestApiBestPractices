@@ -367,7 +367,7 @@ easier for developers to work with API responses and reduces friction when mappi
 
 **Scenarios**  
 - **Interoperability**: Camel case aligns with JavaScript, Java, and many other programming languages, minimizing transformation steps in client applications.  
-- **Framework Standards**: Many frameworks and libraries expect camel case JSON data (e.g., JavaScript’s default object property conventions).  
+- **Framework Standards**: Many frameworks and libraries expect camel case JSON data (e.g., JavaScript's default object property conventions).  
 
 **Benefits**  
 - **Consistency**: Promotes a uniform style across APIs, making them predictable and easier to consume.  
@@ -676,7 +676,7 @@ simplifies server-side logic, and supports a broader range of client-side custom
 
 ### Always use `Base64` encoding or other appropriate methods to handle binary data within JSON or other text-based formats
 Methods like `Base64` encoding should be used when transmitting binary data, such as images or files, in APIs. Since JSON is text-based
-and doesn’t natively support binary data, encoding the binary content into `Base64` converts it into a text format that can be safely
+and doesn't natively support binary data, encoding the binary content into `Base64` converts it into a text format that can be safely
 transmitted within JSON payloads or other text-based formats.
 
 While `Base64` encoding is the most commonly used approach, alternative methods such as `hexadecimal` encoding can also be appropriate

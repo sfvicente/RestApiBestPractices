@@ -114,7 +114,7 @@ Content-Type: application/json
 <br>
 
 
-### Avoid generating complex resource URIs.
+### Avoid generating complex resource URIs
 Keeping resource URIs simple and straightforward enhances usability and maintainability. Complex URIs can lead to confusion
 and make it more challenging for users to interact with your API effectively. By adhering to a clear and logical structure,
 developers can navigate resources with greater ease.
