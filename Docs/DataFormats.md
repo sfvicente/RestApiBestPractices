@@ -3,7 +3,9 @@ The **Data Formats** section focuses on standardizing how data is represented an
 consistency, efficiency, and interoperability. It includes guidelines on default formats like JSON, efficient
 encoding practices, and techniques for minimizing payload size to optimise performance and enhance client compatibility.
 
-## Use JSON as the default data format for responses
+## General guidelines
+
+### Use JSON as the default data format for responses
 JSON is widely supported, lightweight, and easy to read, making it the preferred data format for REST API
 responses. Using JSON as the default ensures compatibility with most modern programming languages and
 tools, streamlining client integration and simplifying data processing.
@@ -44,7 +46,7 @@ JSON's simplicity and ubiquity make it an ideal default data format for REST API
 <br><br>
 
 
-## Support Additional Formats like XML Only When Necessary
+### Support additional formats like XML only when necessary
 While JSON is the default and most widely used format for modern REST APIs, there are scenarios where
 supporting additional formats like XML may be required. However, these formats should only be implemented
 when there is a clear and justified need, such as compliance with legacy systems or specific client requirements.
@@ -111,7 +113,7 @@ Supporting additional formats like XML only when necessary balances modern best 
 <br><br>
 
 
-## Always clearly specify the response format using content-type headers
+### Always clearly specify the response format using `Content-Type` headers
 APIs must explicitly indicate the format of the response body by using the `Content-Type` header. This ensures
 that clients can correctly interpret the data format, reducing errors and enhancing compatibility between clients and servers.  
 
@@ -156,7 +158,7 @@ HTTP/1.1 200 OK
 <br><br>
 
 
-## Standardize Date and Time Fields Using ISO 8601
+### Standardize date and time fields using ISO 8601
 Date and time fields in REST APIs should follow the [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)
 standard. This format ensures consistency, reduces ambiguity, and promotes interoperability between systems. ISO 8601
 provides a universal and unambiguous structure for representing dates and times, supporting both local and UTC formats.
@@ -203,11 +205,11 @@ integration with clients and systems worldwide.
 <br><br>
 
 
-## Adopt Consistent Naming Conventions for Fields (e.g., camelCase or snake_case)
+### Adopt consistent naming conventions for fields (e.g., camelCase or snake_case)
 
-## Minimize Payload Size by Avoiding Unnecessary Fields
+### Minimize payload size by avoiding unnecessary fields
 
-## Use Arrays or Objects Consistently for Collections
+### Use arrays or objects consistently for collections
 When representing collections in your API responses, maintain consistency by choosing either arrays
 or objects to structure the data. This ensures predictable responses and reduces client-side complexity
 when processing collections.
@@ -261,7 +263,7 @@ uniform approach enables better usability and prevents ambiguity in the data str
 <br><br>
 
 
-## Document Supported Data Formats for Each Endpoint
+### Document supported data formats for each endpoint
 Clearly documenting the supported data formats for each endpoint ensures that API consumers understand
 how to send requests and interpret responses. This transparency reduces implementation errors, improves
 developer experience, and promotes interoperability.  
@@ -307,7 +309,7 @@ Accept: application/json
 <br><br>
 
 
-## Validate Input Data Against a Schema (e.g., JSON Schema)
+### Validate input data against a schema (e.g., JSON Schema)
 Input validation ensures that incoming data adheres to expected formats, types, and constraints. By using
 schemas such as JSON Schema, APIs can systematically enforce these rules, reducing the risk of invalid data
 corrupting systems or causing errors.
@@ -389,7 +391,7 @@ Schema validation should always be applied to any API endpoint that accepts stru
 for endpoints handling user-generated input or integrations with external systems.
 <br><br>
 
-## Support Data Compression for Large Payloads (e.g., gzip)
+### Support data compression for large payloads (e.g., gzip)
 Enable data compression, such as `gzip`, to reduce payload size for large responses, improving performance
 and reducing bandwidth usage. Clients and servers must negotiate supported compression formats via the `Accept-Encoding` header.
 

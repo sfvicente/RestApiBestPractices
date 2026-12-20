@@ -1,7 +1,7 @@
 # Security
 
 
-## Data Transmission Security
+## Data transmission security
 These guidelines focus on securing data as it travels between the client and server.
 <br>
 
@@ -83,7 +83,7 @@ See also: `data at rest` `Encryption` `storage` `confidentiality`
 <br><br>
 
 
-## Authentication and Authorization
+## Authentication and authorization
 Covers the mechanisms for verifying user identity and controlling access to resources
 <br>
 
@@ -143,7 +143,7 @@ See also: `tokens` `revocation`
 <br><br>
 
 
-## Input and Output Handling
+## Input and output handling
 Guidelines that address the validation and sanitation of data exchanged between clients and servers.
 <br>
 
@@ -196,7 +196,7 @@ Tags: `error handling` `error messages`
 <br><br>
 
 
-## Rate Limiting and Abuse Prevention
+## Rate limiting and abuse prevention
 These guidelines focus on protecting the API from excessive usage and abuse.
 <br>
 
@@ -249,12 +249,12 @@ Tags: `logging`
 <br><br>
 
 
-## Secure Headers
+## Secure headers
 These guidelines involve using HTTP headers to enhance security.
 <br>
 
 
-## Data Exposure and Endpoint Security
+## Data exposure and endpoint security
 Ensures that the API exposes only necessary data and that endpoints are secured against unauthorized access
 <br>
 
@@ -307,7 +307,7 @@ Tags: `data exposure` `endpoint security`
 <br><br>
 
 
-## Maintenance and Monitoring
+## Maintenance and monitoring
 Emphasizes the importance of ongoing security practices
 <br>
 

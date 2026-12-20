@@ -5,7 +5,7 @@ enabling them to handle failures appropriately. The guidelines emphasize using s
 meaningful error messages, and ensuring that error responses do not expose sensitive information. This approach helps
 improve the reliability and security of the API, leading to a better user experience and easier debugging for both developers and users.
 
-## General Guidelines
+## General guidelines
 <br>
 
 ### Never include information in a response that could be useful for malicious users to attack the API
@@ -78,11 +78,11 @@ Content-Type: application/json
 <br><br>
 
 
-## Client Errors Guidelines
+## Client errors guidelines
 <br>
 
 
-## Server Errors Guidelines
+## Server errors guidelines
 <br>
 
 

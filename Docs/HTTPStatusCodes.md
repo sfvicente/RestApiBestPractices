@@ -4,7 +4,7 @@ has been successfully completed and inform the client about the outcome, such as
 errors. Proper use of status codes enhances the clarity and efficiency of client-server interactions, helping developers understand and
 handle different scenarios appropriately.
 
-## General Guidelines
+## General guidelines
 <br>
 
 
@@ -186,7 +186,7 @@ See Also: `errors` `error handling`
 <br><br>
 
 
-## `2xx` Status Codes Guidelines
+## `2xx` status codes guidelines
 The 2xx class of HTTP status codes indicates that the request was successfully received, understood, and accepted.
 <br>
 
@@ -338,7 +338,7 @@ Tags: `status codes` `204` `No Content` `DELETE` `PUT`
 <br><br>
 
 
-### Always return `206 Partial Content` when serving partial GET requests to support range queries for large resources
+### Always return `206 Partial Content` when serving partial `GET` requests to support range queries for large resources
 Use the `206 Partial Content` status code to indicate that a GET request has been successfully processed and that the server
 is returning only a part of the resource as specified by the client's `Range` header. This is particularly useful for large
 resources such as files or large datasets, where the client may only need a specific portion of the resource at a time.
@@ -361,7 +361,7 @@ Tags: `status codes` `206` `Partial Content` `GET` `range queries` `large resour
 <br><br>
 
 
-## `3xx` Status Codes Guidelines
+## `3xx` status codes guidelines
 The `3xx` class of HTTP status codes indicates that further action needs to be taken by the client to complete the
 request. These codes are typically used for redirection, meaning the requested resource has been moved to a different location.
 
@@ -451,7 +451,7 @@ Tags: `status codes` `302` `Found` `temporary redirection` `HTTP headers` `Locat
 <br><br>
 
 
-### Consider using `303 See Other` to redirect after a POST request, directing the client to retrieve the resource at a different URL
+### Consider using `303 See Other` to redirect after a `POST` request, directing the client to retrieve the resource at a different URL
 Use the `303 See Other` status code is used to indicate that the server has successfully processed a POST request, and the
 client should retrieve the resulting resource by making a GET request to the URL specified in the Location header. This
 status code is typically used to prevent the client from resubmitting the same POST request if the user refreshes the page
@@ -567,7 +567,7 @@ Content-Type: application/json
 <br><br>
 
 
-## `4xx` Status Codes Guidelines
+## `4xx` status codes guidelines
 The 4xx class of HTTP status codes indicates that the client seems to have made an error. These codes are meant
 to inform the client about issues with the request.
 
@@ -922,7 +922,7 @@ See also: HTTP Methods
 <br><br>
 
 
-## `5xx` Status Codes Guidelines
+## `5xx` status codes guidelines
 The 5xx class of HTTP status codes indicates that the server is aware that it has encountered an error or is
 otherwise incapable of performing the request.
 
@@ -939,7 +939,7 @@ See also: HTTP Methods
 <br><br>
 
 
-### Always return `500 Internal Server Error` for unexpected server-side issues that do not fall under other specific 5xx categories
+### Always return `500 Internal Server Error` for unexpected server-side issues that do not fall under other specific `5xx` categories
 
 // TODO: add description
 

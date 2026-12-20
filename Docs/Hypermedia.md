@@ -4,7 +4,9 @@ metadata in responses. It allows clients to navigate resources, perform operatio
 without relying solely on hardcoded URLs or external documentation. By embedding contextual links and controls, 
 hypermedia ensures flexibility, enhances discoverability, and promotes decoupling between client and server.
 
-## Use HATEOAS to Provide Navigation Links in Responses
+## General guidelines
+
+### Use HATEOAS to provide navigation links in responses
 Hypermedia as the Engine of Application State (HATEOAS) is a REST principle that enhances API interactions
 by embedding navigation links in responses. These links guide clients through the API dynamically, reducing
 reliance on static documentation and hardcoded paths.  
@@ -57,7 +59,7 @@ reliance on static documentation and hardcoded paths.
 <br><br>
 
 
-## Include Self Links (`_self`) to Identify Resource Locations
+### Include self links (`_self`) to identify resource locations
 Providing a `_self` link in API responses helps clients identify the canonical URL for the returned resource. This
 ensures clarity, supports hypermedia-driven interactions, and allows clients to make further requests to the
 resource without relying on hardcoded paths.
@@ -100,7 +102,7 @@ Adding `_self` links in API responses ensures that resource locations are explic
 <br><br>
 
 
-## Provide Contextual Links for Related Resources
+### Provide contextual links for related resources
 Contextual links in hypermedia responses enhance the usability and navigability of APIs by including links
 to relevant resources. These links help clients discover and interact with related data or operations without
 relying on hardcoded logic or external documentation.  
@@ -153,7 +155,7 @@ relying on hardcoded logic or external documentation.
 <br><br>
 
 
-## Use Link Relations (e.g., `rel`) to Describe Link Purposes
+### Use link relations (e.g., `rel`) to describe link purposes
 Link relations (`rel` attributes) describe the purpose of a hyperlink in an API response, providing clients with
 semantic context about the relationship between resources. By using standard or custom link relations, APIs
 become more self-explanatory, enabling better navigation and automation.
@@ -205,7 +207,7 @@ Using `rel` attributes standardizes link purpose across APIs, improving usabilit
 <br><br>
 
 
-## Support Pagination with Hypermedia Controls (e.g., `next`, `prev`)
+### Support pagination with hypermedia controls (e.g., `next`, `prev`)
 Hypermedia controls for pagination, such as `next` and `prev` links, simplify navigating through large datasets
 by embedding navigation metadata directly in the response. This approach enhances usability and ensures clients
 can dynamically follow links without hardcoding pagination logic.
@@ -258,9 +260,9 @@ Embedding hypermedia controls in pagination ensures intuitive navigation and sim
 <br><br>
 
 
-## Provide Forms or Templates for Actionable Resources
+### Provide forms or templates for actionable resources
 
-## Document Hypermedia Controls and Link Relations Clearly
+### Document hypermedia controls and link relations clearly
 Hypermedia controls and link relations provide clients with the ability to navigate, discover, and interact
 with your API dynamically. Clear documentation of these elements ensures that clients can fully leverage the
 hypermedia capabilities of your API while maintaining consistent and predictable behaviour.  
@@ -319,7 +321,7 @@ By clearly documenting hypermedia controls and link relations, you empower clien
 <br><br>
 
 
-## Embed Links for Optional Operations Based on User Roles or State
+### Embed links for optional operations based on user roles or state
 Including links for optional operations, tailored to user roles or the resource state, enables clients to discover
 context-sensitive actions dynamically. This approach adheres to HATEOAS principles, simplifying API interactions
 and reducing hardcoded logic on the client side.
@@ -371,7 +373,7 @@ Embedding context-sensitive links simplifies client integration, minimizes error
 <br><br>
 
 
-## Design Consistent Hypermedia Responses Across Endpoints
+### Design consistent hypermedia responses across endpoints
 Hypermedia responses enhance API usability by embedding links within responses, guiding clients on available actions
 and navigation paths. Consistency in hypermedia design ensures predictable structures across endpoints, fostering seamless
 integration and reducing client-side implementation complexity.  
@@ -424,7 +426,7 @@ By designing consistent hypermedia responses across endpoints, APIs can improve 
 <br><br>
 
 
-## Use Standard Media Types for Hypermedia (e.g., HAL, JSON:API)
+### Use standard media types for hypermedia (e.g., HAL, JSON:API)
 Adopting standard media types like HAL or JSON:API for hypermedia APIs promotes consistency, interoperability, and
 ease of use. These formats define conventions for structuring resources and embedding links, enabling clients to
 navigate and interact with APIs effectively.

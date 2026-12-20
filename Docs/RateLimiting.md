@@ -3,7 +3,7 @@ Rate limiting is a technique used to control the number of requests that a clien
 API within a defined period of time. The purpose of rate limiting is to protect the API from being overwhelmed by too many requests,
 which can lead to degraded performance, increased latency, or even denial of service.
 
-## General Guidelines
+## General guidelines
 
 ### Always return an HTTP `429 Too Many Requests` response when a rate limit is reached under normal conditions
 A `429 Too Many Requests` response should be returned when clients exceed the defined rate limits, accompanied by headers indicating the
@@ -36,7 +36,7 @@ Tags: `rate limiting` `HTTP status code` `429 Too Many Requests`
 <br><br>
 
 
-## Documentation and Communication Guidelines
+## Documentation and communication guidelines
 
 ### Clearly communicate rate limiting policies to consumers through documentation
 The rate limiting policies should be clearly communicated to API consumers through documentation. This transparency helps
@@ -46,7 +46,7 @@ and maintain the reliability and performance of the API.
 
  **Documentation Example**:
 
-#### Rate Limiting Policy
+#### Rate limiting policy
 Our API employs rate limiting to ensure fair use and maintain optimal performance for all users. Below are the details of our rate limiting policies:
 
 1. **Rate Limit**: 
@@ -70,11 +70,11 @@ Our API employs rate limiting to ensure fair use and maintain optimal performanc
 
 **Example Response When Rate Limit Is Exceeded**:
 
-#### Client Request
+#### Client request
 ```http
 GET /api/products
 ```
-#### Server Response
+#### Server response
 ```http
 HTTP/1.1 429 Too Many Requests
 Content-Type: application/json
@@ -98,7 +98,7 @@ Tags: `rate limiting` `documentation` `request limits` `429 Too Many Requests` `
 <br><br>
 
 
-## Implementation Guidelines
+## Implementation guidelines
 
 ### Always implement rate limiting using token bucket or sliding window algorithms to balance fairness and efficiency
 To effectively manage traffic and balance both fairness and efficiency, always implement rate limiting using proven algorithms
@@ -115,7 +115,7 @@ avoid unintended service disruptions.
 <br><br>
 
 
-## HTTP Headers Guidelines
+## HTTP headers guidelines
 
 ### Always use the `X-RateLimit-Limit` header to communicate the maximum number of requests permitted for an endpoint
 The `X-RateLimit-Limit` header should be used to communicate to clients the maximum number of requests permitted for a specific
@@ -173,7 +173,7 @@ Tags: `rate limiting` `X-RateLimit-Remaining` `response headers`
 <br><br>
 
 
-### Always use the X-Rate-Limit-Reset header to indicate when the rate limit will reset
+### Always use the `X-Rate-Limit-Reset` header to indicate when the rate limit will reset
 The `X-Rate-Limit-Reset` header informs clients when the current rate limit window will reset. This helps clients understand
 how long they need to wait before they can resume making requests at the normal rate. The header typically returns a timestamp
 (in UTC) or a time value (in seconds) indicating when the rate limit will reset.
@@ -201,7 +201,7 @@ Tags: `rate limiting` `X-Rate-Limit-Reset` `response headers` `retry logic` `cli
 <br><br>
 
 
-## Reliability and User Experience Guidelines
+## Reliability and user experience guidelines
 
 ### Consider limiting resource usage instead of returning an HTTP `429 Too Many Requests` under severe conditions
 During periods of excessive requests, particularly when under attack, indiscriminately returning `429 Too Many Requests` for each
