@@ -4,11 +4,11 @@ strategies to manage versioning effectively, ensuring backward and forward compa
 introduce new features, handle breaking changes, and negotiate API versions without disrupting existing integrations. This approach
 promotes long-term stability, ease of maintenance, and a reliable API experience that fosters adoption and trust.
 
-## General Guidelines
+## General guidelines
 <br>
 
 
-### Avoid ignoring unknown input fields in the message payload by returning an error with an HTTP 400 status code
+### Avoid ignoring unknown input fields in the message payload by returning an error with an HTTP `400` status code
 To maintain strict validation and ensure the integrity of API requests, avoid silently ignoring unknown input fields in the message
 payload. Instead, return a clear error response, such as an HTTP `400 Bad Request` status code, to inform clients that the request
 includes invalid or unexpected data. This approach prevents confusion, ensures clients are aware of any incorrect usage, and reinforces
@@ -52,7 +52,7 @@ Tags: `validation`, `error-handling`, `security`, `http-400-bad-request`, `data-
 <br><br>
 
 
-### Avoid ignoring unknown input fields in the URI by returning an error with an HTTP 400 status code
+### Avoid ignoring unknown input fields in the URI by returning an error with an HTTP `400` status code
 To ensure that API requests are accurately formed and to prevent unexpected behavior, avoid silently accepting unknown fields
 in the URI. Instead, return an HTTP `400 Bad Request` status code to clearly indicate that the request contains invalid or
 unexpected parameters. This approach improves clarity and helps clients understand when their requests do not meet the API's
@@ -95,7 +95,7 @@ Tags: `error-handling`, `http-400`, `uri-validation`, `input-validation`, `clien
 
 
 
-## General
+## Versioning guidelines
 <br>
 
 

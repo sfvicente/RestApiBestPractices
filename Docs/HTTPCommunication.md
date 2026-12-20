@@ -3,7 +3,7 @@ HTTP communication in the context of REST APIs involves using standard HTTP meth
 operations on resources identified by URLs. Each HTTP verb provides a specific action, making REST APIs intuitive and
 enabling clear, predictable interactions between clients and servers.
 
-## HTTP `GET` Method Guidelines
+## HTTP `GET` method guidelines
 The HTTP GET method is a request method used to retrieve data from a specified resource on the server. It's one of the
 most commonly used HTTP methods and is primarily used for fetching information. When a client sends a GET request to a
 server, it typically includes parameters in the URL to specify the resource to retrieve or query parameters to filter the results.
@@ -18,7 +18,7 @@ effects on the server.
 
 **Example**:
 
-#### Example for Single Resource
+#### Example for single resource
 
 ```http
 GET /articles/123
@@ -41,7 +41,7 @@ Content-Type: application/json
 
 - **Response**: The server responds with a `200 OK` status code and the body contains the details of the article with ID `123`, including its `id`, `title`, `content`, `createdAt`, and `updatedAt` timestamps.
 
-#### Example for Collection of Resources
+#### Example for collection of resources
 
 ```http
 GET /articles
@@ -185,7 +185,7 @@ See also: Filtering, Pagination
 
 
 
-## HTTP `POST` Method Guidelines
+## HTTP `POST` method guidelines
 The HTTP POST method is a request method used to submit data to be processed by a specified resource on the
 server. It's commonly used when creating new resources or when submitting data to a server that will trigger
 a specific action. Unlike GET requests, which retrieve data, POST requests typically include data in the request
@@ -482,7 +482,7 @@ Tags: `HTTP methods` `POST` `idempotency` `reliability` `error handling` `consis
 
 
 
-## HTTP `PUT` Method Guidelines
+## HTTP `PUT` method guidelines
 The HTTP PUT method is a request method used to update or replace a resource on the server with the representation
 enclosed in the request payload. It's commonly employed when the client intends to update an existing resource or
 create a new one if it doesn't exist. PUT typically replaces the entire resource with the new representation provided
@@ -774,7 +774,7 @@ HTTP/1.1 204 No Content
 
 
 
-## HTTP `DELETE` Method Guidelines
+## HTTP `DELETE` method guidelines
 The HTTP DELETE method is a standard HTTP request method used to delete a specified resource on a server. When a client sends a
 DELETE request, it instructs the server to remove the resource identified by the URI. This method is idempotent, meaning that
 multiple identical requests have the same effect as a single request. 
@@ -890,7 +890,7 @@ See also: Idempotency
 
 
 
-## HTTP `PATCH` Method Guidelines
+## HTTP `PATCH` method guidelines
 The HTTP PATCH method is a request method used to apply partial modifications to a resource on a server. Unlike the PUT
 method, which updates the entire resource, PATCH allows for more fine-grained updates, modifying only the specified parts
 of the resource. This method is not necessarily idempotent, as applying the same patch multiple times can result in
@@ -898,7 +898,7 @@ different outcomes.
 <br>
 
 
-### Always use PATCH requests for partial or incremental updates to existing resources
+### Always use `PATCH` requests for partial or incremental updates to existing resources
 `PATCH` requests are used to apply partial updates to an existing resource. Unlike `PUT` requests, which replace the entire
 resource with the new data, `PATCH` requests allow clients to send only the changes or updates that need to be applied. This
 makes `PATCH` ideal for scenarios where only specific fields of a resource need to be modified without affecting the entire
@@ -942,7 +942,7 @@ Tags: `HTTP methods` `PATCH` `partial updates` `incremental updates` `resource m
 <br><br>
 
 
-### Always return a 200 OK status code on a successful PATCH request when the updated resource is included in the response body
+### Always return a `200 OK` status code on a successful `PATCH` request when the updated resource is included in the response body
 
 // TODO: add description.
 
@@ -953,7 +953,7 @@ Tags: `HTTP methods` `PATCH` `partial updates` `incremental updates` `resource m
 <br><br>
 
 
-### Always return a 204 No Content status code on a successful PATCH request when no response body is included
+### Always return a `204 No Content` status code on a successful `PATCH` request when no response body is included
 
 // TODO: add description.
 
@@ -964,7 +964,7 @@ Tags: `HTTP methods` `PATCH` `partial updates` `incremental updates` `resource m
 <br><br>
 
 
-### Always return a 400 Bad Request status code for malformed PATCH requests
+### Always return a `400 Bad Request` status code for malformed `PATCH` requests
 
 // TODO: add description.
 
@@ -975,7 +975,7 @@ Tags: `HTTP methods` `PATCH` `partial updates` `incremental updates` `resource m
 <br><br>
 
 
-### Always return a 422 Unprocessable Entity status code for semantically incorrect PATCH requests
+### Always return a `422 Unprocessable Entity` status code for semantically incorrect `PATCH` requests
 
 // TODO: add description.
 
@@ -986,7 +986,7 @@ Tags: `HTTP methods` `PATCH` `partial updates` `incremental updates` `resource m
 <br><br>
 
 
-### Consider using JSON Patch for implementing PATCH requests to perform partial updates on resources
+### Consider using JSON Patch for implementing `PATCH` requests to perform partial updates on resources
 To enable efficient partial updates to resources, consider using JSON Patch, a standardized format defined
 in [RFC 6902](https://datatracker.ietf.org/doc/html/rfc6902), for `PATCH` requests. JSON Patch specifies a
 concise and clear method for updating specific parts of a resource, allowing for operations like `add`,
@@ -1079,7 +1079,7 @@ Tags: `HTTP methods` `PATCH` `idempotency` `partial updates` `reliability` `pred
 <br><br>
 
 
-### Ensure PATCH requests are atomic to maintain data consistency
+### Ensure `PATCH` requests are atomic to maintain data consistency
 
 // TODO: add description.
 
@@ -1090,7 +1090,7 @@ Tags: `HTTP methods` `PATCH` `idempotency` `partial updates` `reliability` `pred
 <br><br>
 
 
-### Implement mechanisms to handle concurrent PATCH modifications
+### Implement mechanisms to handle concurrent `PATCH` modifications
 
 // TODO: add description.
 
@@ -1101,7 +1101,7 @@ Tags: `HTTP methods` `PATCH` `idempotency` `partial updates` `reliability` `pred
 <br><br>
 
 
-## HTTP `HEAD` Method Guidelines
+## HTTP `HEAD` method guidelines
 The HTTP HEAD method is a request method used to retrieve the headers of a specified resource, without fetching the actual
 body content. When a client sends a HEAD request, the server responds with the same headers it would send for a GET request,
 but without the response body. This method is useful for checking metadata, such as content type and size, or testing if a
@@ -1119,7 +1119,7 @@ particularly when clients only need to check the headers before making decisions
 
 **Example**:
 
-#### Example for Single Resource
+#### Example for single resource
 
 ```http
 HEAD /articles/123
@@ -1137,7 +1137,7 @@ ETag: "abc123"
 
 - **Response**: The server responds with the headers that describe the article with ID `123`, including `Content-Type`, `Content-Length`, `Last-Modified`, and `ETag`. The response does not include the body of the article.
 
-#### Example for Collection of Resources
+#### Example for collection of resources
 
 ```http
 HEAD /articles
@@ -1175,7 +1175,7 @@ See also: Concurrency
 
 
 
-## HTTP `OPTIONS` Method Guidelines
+## HTTP `OPTIONS` method guidelines
 The HTTP OPTIONS method is a request method used to describe the communication options available for a specified resource
 or the server as a whole. When a client sends an OPTIONS request, the server responds with the allowed HTTP methods (such as
 GET, POST, PUT, DELETE) that can be performed on the resource. This method is useful for determining the capabilities of a
@@ -1228,7 +1228,7 @@ See also: HTTP Methods
 <br><br>
 
 
-## HTTP 'TRACE' Method Guidelines
+## HTTP `TRACE` method guidelines
 The HTTP TRACE method is a request method used for diagnostic purposes, allowing the client to see what is being received
 at the other end of the request chain and to use that data for testing or debugging. When a client sends a TRACE request,
 the server echoes back the received request so the client can see any modifications or additions made by intermediate

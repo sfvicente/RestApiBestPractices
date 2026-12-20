@@ -3,7 +3,7 @@ The **Design Principles** section outlines foundational guidelines for building 
 APIs. It covers key principles like consistency, simplicity, predictability, and adherence to RESTful standards,
 ensuring APIs are intuitive, maintainable, and aligned with client needs.
 
-## General Guidelines
+## General guidelines
 
 
 
@@ -36,7 +36,7 @@ occurs during the operation.
 
 **Examples**:
 
-#### Example for Creating a Resource with Related Entities
+#### Example for creating a resource with related entities
 
 When creating a resource that involves related entities, ensure that either all entities are created successfully, or
 none are created if an error occurs.
@@ -78,7 +78,7 @@ Location: /orders/456
 - **Response**: The server responds with a `201 Created` status code and includes the URI of the newly created order. If
 any part of the operation fails (e.g., invalid `productId`), the entire operation is rolled back, and no resources are created.
 
-#### Example for Updating a Resource with Multiple Steps
+#### Example for updating a resource with multiple steps
 
 When updating a resource that involves multiple steps, ensure that either all steps are completed successfully, or the
 operation is aborted.
@@ -129,7 +129,7 @@ Tags: `atomic operations` `consistency` `data integrity` `rollback` `transaction
 
 
 
-## Consistency Guidelines
+## Consistency guidelines
 <br>
 
 

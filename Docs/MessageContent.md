@@ -4,7 +4,7 @@
 
 
 
-## Data Structure
+## Data structure
 <br>
 
 ### Always maintain consistent data structures across endpoints to ensure predictable responses
@@ -69,7 +69,7 @@ Tags: data structure consistency, response predictability, API design
 <br><br>
 
 
-## Data Formats
+## Data formats
 <br>
 
 
@@ -330,7 +330,7 @@ Tags: `response format` `JSON` `content negotiation` `interoperability` `default
 <br><br>
 
 
-## JSON Data
+## JSON data
 <br>
 
 

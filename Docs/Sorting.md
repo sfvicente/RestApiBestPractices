@@ -1,7 +1,7 @@
 # Sorting
 
 
-## General Guidelines
+## General guidelines
 <br>
 
 

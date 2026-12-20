@@ -4,7 +4,9 @@ performance, reduce latency, and optimise server resources. It includes strategi
 distinguishing between public and private caches, and maintaining data freshness while ensuring security.
 
 
-## Define Cache-Control Headers to Manage Caching Behavior
+## General guidelines
+
+### Define `Cache-Control` headers to manage caching behavior
 The `Cache-Control` header provides precise control over how resources are cached by clients, proxies, and CDNs, allowing
 APIs to optimize performance while ensuring data consistency. By defining `Cache-Control` directives in API responses,
 services can balance the trade-offs between reducing server load and ensuring clients access up-to-date information.  
@@ -58,7 +60,7 @@ data consistency, delivering a better user experience while reducing server load
 <br><br>
 
 
-## Use ETags for Conditional Requests and Cache Validation
+### Use ETags for conditional requests and cache validation
 ETags (Entity Tags) provide a mechanism for validating the state of a resource and enabling efficient cache
 management. By including ETags in responses, APIs allow clients to determine whether a resource has changed
 since it was last fetched, reducing unnecessary data transfer and improving performance.  
@@ -105,7 +107,7 @@ By leveraging ETags for conditional requests and cache validation, APIs can enha
 <br><br>
 
 
-## Always define resource expiry using the `expires` header
+### Always define resource expiry using the `Expires` header
 Use the `Expires` header to communicate the precise expiration time of cached resources, ensuring that clients
 and intermediaries know when to treat cached data as stale. This facilitates efficient caching and prevents serving
 outdated content.  
@@ -148,7 +150,7 @@ Expires: Mon, 18 Dec 2024 12:00:00 GMT
 <br><br>
 
 
-## Leverage 304 Not Modified Responses to Save Bandwidth
+### Leverage `304 Not Modified` responses to save bandwidth
 Efficient use of `304 Not Modified` responses reduces bandwidth usage and improves client performance by avoiding
 the retransmission of unchanged resources. Implementing this feature ensures clients receive updated data only
 when necessary, optimising resource consumption.
@@ -192,9 +194,9 @@ Proper implementation of `304 Not Modified` responses ensures efficient bandwidt
 <br><br>
 
 
-## Avoid caching for sensitive data
+### Avoid caching for sensitive data
 
-## Avoid caching for dynamic data
+### Avoid caching for dynamic data
 Dynamic data represents frequently changing information that may lose relevance or accuracy quickly if cached. Avoid
 caching such data to ensure clients always receive up-to-date responses, maintaining the integrity and timeliness of the API's output.  
 
@@ -242,9 +244,9 @@ By avoiding caching for dynamic data, APIs can deliver timely, accurate informat
 <br><br>
 
 
-## Enable Client-Side Caching for Static Resources
+### Enable client-side caching for static resources
 
-## Invalidate Cached Data When Resources Change
+### Invalidate cached data when resources change
 Cached data must be invalidated promptly when the underlying resource changes to ensure clients always receive
 up-to-date information. Failing to invalidate stale caches can lead to inconsistencies, incorrect data, and a
 poor user experience.
@@ -292,7 +294,7 @@ Proper cache invalidation ensures consistency and reliability while balancing pe
 <br><br>
 
 
-## Always distinguish between public and private caches using cache directives
+### Always distinguish between public and private caches using cache directives
 Properly distinguishing between public and private caches ensures that cached data is stored and served
 appropriately, maintaining both performance and security. Cache directives like `public` and `private`
 help control where responses can be cached, preventing sensitive information from being exposed to
@@ -354,7 +356,7 @@ Proper use of cache directives ensures APIs leverage caching benefits without co
 <br><br>
 
 
-## Always set `Vary` headers for content negotiation
+### Always set `Vary` headers for content negotiation
 Use the `Vary` header to indicate which request headers influence the response content during content
 negotiation. This ensures that caches and intermediaries correctly store and serve responses tailored
 to client preferences.
@@ -444,9 +446,9 @@ Vary: Authorization
 <br><br>
 
 
-## Cache Busting Techniques for Versioned Resources
+### Cache busting techniques for versioned resources
 
-## Document Caching Strategies for Each Endpoint
+### Document caching strategies for each endpoint
 Clearly document the caching strategies applied to each API endpoint to help clients understand how data is
 stored, retrieved, and updated. Proper documentation allows developers to optimise client-side caching, reduce
 unnecessary network requests, and ensure data freshness.  

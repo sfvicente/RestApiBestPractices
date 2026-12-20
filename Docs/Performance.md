@@ -5,7 +5,7 @@ and high traffic loads more effectively, providing faster, more scalable, and re
 <br>
 
 
-## General Guidelines
+## General guidelines
 <br>
 
 
@@ -71,7 +71,7 @@ Tags: `pagination` `data collection management` `performance optimization` `reso
 
 
 
-## Compression Guidelines
+## Compression guidelines
 <br>
 
 

@@ -2,7 +2,7 @@
 Pagination is a technique used in REST APIs for managing large datasets efficiently. It allows clients to request data in
 smaller, manageable chunks using query parameters, improving performance and user experience.
 
-## General Guidelines
+## General guidelines
 <br>
 
 
@@ -161,7 +161,7 @@ Tags: `partial sets` `pagination` `limited results` `client expectations` `data 
 
 
 
-## Implementation Guidelines
+## Implementation guidelines
 
 
 ### Always use query parameters for pagination
