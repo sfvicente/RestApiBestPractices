@@ -64,3 +64,32 @@ Host: api.example.com
 
 Do not add `Tags:` lines, `<br>` spacers or other labels such as "Key Points" or "Guideline". Separate rules with a
 single blank line.
+
+## Examples
+
+- Use one fictional API throughout: `https://api.example.com`, with resources such as `/v1/orders`, `/v1/customers`
+  and `/v1/products`. Use `example.com` domains for any other URL
+  ([RFC 2606](https://www.rfc-editor.org/rfc/rfc2606)).
+- Use ```` ```http ```` blocks for whole requests and responses, starting with the request line or the status line.
+  Use ```` ```json ```` blocks for a body shown on its own.
+- JSON must be valid: no comments, no trailing commas and no `...` placeholders. Explain parts of an example in the
+  text below the block.
+- Examples follow every other convention in this file, including camelCase property names, `/v1/` in paths and
+  Problem Details error bodies.
+- Use realistic but clearly fictional data. Never use real personal data, credentials or tokens.
+
+## Standards references
+
+When a rule depends on a standard, link to it on [rfc-editor.org](https://www.rfc-editor.org). Cite the current
+version, not the one it replaced.
+
+| Topic | Cite | Instead of |
+|---|---|---|
+| HTTP semantics, methods, status codes and headers | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) | RFC 7231, RFC 2616 |
+| Caching | [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111) | RFC 7234 |
+| Error responses | [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457) | RFC 7807 |
+| Date and time format | [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339) | |
+| URI syntax | [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986) | |
+| `PATCH` method | [RFC 5789](https://www.rfc-editor.org/rfc/rfc5789) | |
+| JSON Patch | [RFC 6902](https://www.rfc-editor.org/rfc/rfc6902) | |
+| Custom header names | [RFC 6648](https://www.rfc-editor.org/rfc/rfc6648) | |
