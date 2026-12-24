@@ -93,3 +93,16 @@ version, not the one it replaced.
 | `PATCH` method | [RFC 5789](https://www.rfc-editor.org/rfc/rfc5789) | |
 | JSON Patch | [RFC 6902](https://www.rfc-editor.org/rfc/rfc6902) | |
 | Custom header names | [RFC 6648](https://www.rfc-editor.org/rfc/rfc6648) | |
+
+## Language
+
+- Use American English, for example "optimize", "behavior" and "color".
+- Write short, direct sentences. Refer to "the API", "the server" and "clients" rather than "you" or "we".
+- Spell out an abbreviation the first time it appears on a page. HTTP, URL, URI, API, JSON and REST need no
+  explanation.
+
+## One rule, one home
+
+Each rule lives on exactly one page. When another page touches the same topic, it links to the rule instead of
+repeating it. If two pages contain the same rule, keep it on the page where readers would look for it first, and
+replace the other copy with a link.
