@@ -106,3 +106,16 @@ version, not the one it replaced.
 Each rule lives on exactly one page. When another page touches the same topic, it links to the rule instead of
 repeating it. If two pages contain the same rule, keep it on the page where readers would look for it first, and
 replace the other copy with a link.
+
+## Technical positions
+
+These positions apply on every page. A rule or example that contradicts one of them is a bug.
+
+| Topic | Position |
+|---|---|
+| Versioning | Put the major version in the path, for example `/v1/orders`. Backward-compatible, additive changes do not change the version. Header or media type versioning can be described as an alternative, not as the default. |
+| Unknown fields | Clients ignore unknown fields in responses. Servers ignore unknown fields in requests by default; rejecting them with `400 Bad Request` is an opt-in that the API documents. |
+| Naming | camelCase for JSON property names and query parameters. Lowercase kebab-case plural nouns for path segments, for example `/v1/order-items`. |
+| Dates and times | [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339) strings in UTC with a `Z` suffix, for example `2026-12-25T14:30:00Z`. |
+| Errors | Every `4xx` and `5xx` response has a [Problem Details](https://www.rfc-editor.org/rfc/rfc9457) body with the media type `application/problem+json`. |
+| Headers | Use a standard header where one exists. Custom header names have no `X-` prefix ([RFC 6648](https://www.rfc-editor.org/rfc/rfc6648)). |
