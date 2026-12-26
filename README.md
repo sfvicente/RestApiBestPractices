@@ -2,6 +2,17 @@
 
 This project is a collection of best practices and guidelines for REST API design and development.
 
+## How to read these guidelines
+Each rule starts with a keyword that says how strictly it applies:
+
+| Keyword | Meaning |
+|---|---|
+| **Always** / **Never** | Required. Breaking the rule causes incorrect behavior, interoperability problems or a security risk. |
+| **Prefer** / **Avoid** | The recommended default. Depart from it only for a specific, documented reason. |
+| **Consider** | Optional. Useful in some situations. |
+
+The keywords map to the MUST, SHOULD and MAY levels of [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119). See [CONTRIBUTING.md](CONTRIBUTING.md) for how the rules are written and the positions they share.
+
 ## Fundamentals
 - [Introduction to REST](Docs/Fundamentals/IntroductionREST.md)
 - [REST APIs](Docs/Fundamentals/RESTAPIs.md)
